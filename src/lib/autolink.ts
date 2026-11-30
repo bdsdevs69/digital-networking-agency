@@ -29,6 +29,10 @@ const TARGETS: Target[] = [
   { re: /\bTechBullion\b/, href: "/get-featured-in/techbullion" },
   { re: /\bFast Company\b/, href: "/get-featured-in/fast-company" },
   { re: /\bCEO Weekly\b/, href: "/get-featured-in/ceo-weekly" },
+  { re: /\b(?:NY Weekly|New York Weekly)\b/, href: "/get-featured-in/ny-weekly" },
+  { re: /\bTeen Vogue\b/, href: "/get-featured-in/teen-vogue" },
+  { re: /\bBoston Herald\b/, href: "/get-featured-in/boston-herald" },
+  { re: /\bCharlotte Observer\b/, href: "/get-featured-in/charlotte-observer" },
   { re: /\bEntrepreneur(?= magazine|\.com| or | and |,)/, href: "/get-featured-in/entrepreneur" },
 ];
 

@@ -75,7 +75,7 @@ export const OUTLETS: Outlet[] = [
     guideSlug: "how-to-get-featured-in-yahoo-finance",
     name: "Yahoo Finance",
     prep: "on",
-    metaDescription: "How to get featured on Yahoo Finance: the newswire route and its ticker rule, the editorial route most private companies use, and the free Community option.",
+    metaDescription: "How to get featured on Yahoo Finance: Yahoo's ticker rule for press releases, the publisher route most private companies use, and what to ask any service.",
     title: "Get Featured on Yahoo Finance | Digital Networking Agency",
     subhead: "One of the most-visited finance sites in the world",
     value:
@@ -85,7 +85,7 @@ export const OUTLETS: Outlet[] = [
     why:
       "A recognised financial name that stays searchable and reads as credible to investors and a financially literate audience.",
     audience: "Founders raising, fintech and finance-facing brands.",
-    routes: "Three routes, and the first has a real gate. A release distributed through a newswire Yahoo ingests needs a ticker symbol in the header and an exchange Yahoo covers, so if you are private or pre-revenue it is not straightforwardly open to you, whatever a vendor promises. The realistic route for most clients is a feature with a publication whose content reaches the platform, which takes weeks and depends on both the outlet and the platform. A company data listing is reference information, not coverage. There is also a free option: publishing analysis in Yahoo Finance Community and submitting it for ticker-page consideration, which suits a genuine view on a listed company rather than a profile. We confirm which one applies before starting.",
+    routes: "Three routes, and the first has a real gate. Yahoo's own help page says a press release must carry the ticker symbol in its header and that it covers companies traded on exchanges it tracks, with releases arriving through the newswires it lists (checked 30 November 2026). So if you are private or pre-revenue it is not straightforwardly open to you, whatever a vendor promises. The realistic route for most clients is a feature with a publication whose content reaches the platform, which takes weeks and depends on both the outlet and Yahoo. Company profile data comes from Capital IQ and Morningstar and is reference information, not coverage. Posting in Yahoo Finance Community is free, but it is user content rather than a feature. We confirm which route applies before starting.",
     story: "The reader here is financially literate and sceptical, so the piece needs a thesis rather than a profile. What works is a specific read on a market with figures behind it: what your data shows about where demand is moving, how a regulatory change alters the economics of a sector, why a cost line everyone ignores is about to matter. Say what you measured and over what period. A founder who can explain the mechanics of their industry's margins, and stand behind the numbers, is far more useful than one describing a journey. It reads as market or industry context rather than company news, and anything resembling a price prediction or a nudge to buy is wrong for the page.",
   },
   {
@@ -158,6 +158,7 @@ export const OUTLETS: Outlet[] = [
     guideSlug: "how-to-get-featured-in-ny-weekly",
     name: "NY Weekly",
     title: "Get Featured in NY Weekly | Digital Networking Agency",
+    metaDescription: "How to get featured in NY Weekly (New York Weekly): who publishes it, whether it is legit, its own submission route, and how DNA places your feature.",
     subhead: "A New York dateline that travels",
     value:
       "We develop and place a dedicated feature about you in NY Weekly. You approve every word before it goes live.",
@@ -166,7 +167,7 @@ export const OUTLETS: Outlet[] = [
     why:
       "A New York association reads as serious to people who have never set foot there. It signals operating where the standard is high.",
     audience: "Founders and brands with a New York angle.",
-    routes: "NY Weekly is a digital publication and the routes are direct: approach the editorial team yourself at no cost, or use a managed placement where the angle is developed, the piece is written to the title's standard, and you approve the draft before it goes live. There is no membership tier or bylined columnist programme attached. Worth confirming on any placement is the exact domain, because this is nyweekly.com, a modern digital title with no connection to the historic New York Weekly story paper that folded early last century. You do not need to be based in New York to appear, though an honest link to the market makes the piece easier to place and better to read.",
+    routes: "NY Weekly is a digital publication and the routes are direct. Its contact page invites anyone interested in being featured to use the form or email media@matrixglobalbrands.com, and says every submission is reviewed by its editorial team (checked 30 November 2026). The alternative is a managed placement, where the angle is developed, the piece is written to the title's standard and you approve the draft before it goes live. Worth confirming on any placement is the exact domain, nyweekly.com, which the site styles New York Weekly and credits to Matrix Global, LLC. You do not need to be based in New York to appear, though an honest link to the market makes the piece easier to place and better to read.",
     story: "What travels here is a story with a hook rather than a company profile. That usually means a shift you are seeing in a competitive market and can describe in detail: how the customers you serve in the city have changed what they buy, what a new operator has to get right to survive here, a partnership or launch that says something about where a sector is going. It sits in the business or founder coverage, near culture rather than away from it. The New York connection should be real and specific, whether that is where you operate, who you serve, or what you are seeing in the market. A general profile with a New York label bolted on reads exactly like that.",
   },
   {
@@ -1887,13 +1888,13 @@ export const OUTLETS: Outlet[] = [
     guideSlug: "how-to-get-featured-in-boston-herald",
     name: "Boston Herald",
     title: "Get Featured in the Boston Herald | DNA PR",
-    metaDescription: "How to get featured in the Boston Herald: how op-eds and letters reach its opinion pages, what suits its Boston sections, and how DNA PR places your feature.",
+    metaDescription: "How to get featured in the Boston Herald: its op-ed and letter submission routes, where news tips go, what suits its sections, and how DNA PR can help.",
     subhead: "Boston news, politics and sport, tabloid style",
     value: "We write a custom feature about you and manage the placement. You approve every word before it goes live.",
     about: "The Boston Herald is one of the oldest daily newspapers in the United States and is part of MediaNews Group. It covers Boston and Massachusetts in print and at bostonherald.com.",
     why: "It is read by people who follow Boston closely, from City Hall and the State House to the city's teams, so a feature here reaches a local audience that cares about the region.",
     audience: "Boston and Massachusetts businesses, founders, restaurants, health practitioners, sports and fitness brands, and community organisations.",
-    routes: "There are two ways in. The first is to approach the paper yourself. The newsroom takes news tips, and the opinion pages run letters and guest op-eds, with the submission route set out on the Herald's own site. That is free and suits a strong argument or genuine news, but it is slow, there is no promise of a reply, and the editors decide what runs. The second is to work with DNA. We develop the angle with you, write the feature to the Herald's standard, manage the placement and send you the draft first. Nothing goes live until you have approved every word, and we will say if another outlet suits your story better.",
+    routes: "There are two ways in. The first is to approach the paper yourself. Its contact page lists newstips@bostonherald.com for news and letterstoeditor@bostonherald.com for letters, and its opinion menu links to a Submit a Letter form (checked 30 November 2026). That is free and suits a strong argument or genuine news, but it is slow, there is no promise of a reply, and the editors decide what runs. The second is to work with DNA. We develop the angle with you, write the feature to the Herald's standard, manage the placement and send you the draft first. Nothing goes live until you have approved every word, and we will say if another outlet suits your story better.",
     story: "The Herald is a Boston paper with a direct, punchy voice. Its pages cover local news, crime, Massachusetts politics and the State House, business, entertainment, food and things to do, and a large amount of sport built around the Red Sox, Patriots, Celtics and Bruins. Its opinion section mixes editorials, columnists, letters and guest op-eds. The stories that suit it are local and plain-spoken: a Boston founder solving a city problem, a Massachusetts employer growing, a restaurant with a story behind it, or an expert who can explain a local issue in a few clear sentences. A story with no Boston or Massachusetts angle is better placed in a national title.",
   },
   {
@@ -1986,13 +1987,13 @@ export const OUTLETS: Outlet[] = [
     guideSlug: "how-to-get-featured-in-charlotte-observer",
     name: "Charlotte Observer",
     title: "Get Featured in the Charlotte Observer | DNA PR",
-    metaDescription: "How to get featured in the Charlotte Observer: submitting a story or an op-ed, pitching the right reporter, and how DNA develops a local story you approve.",
+    metaDescription: "How to get featured in the Charlotte Observer: its op-ed form and 700-word limit, where news tips go, the right reporter to pitch, and how DNA can help.",
     subhead: "Charlotte stories, written to the Observer's standard",
     value: "We write a custom feature about you and manage the placement. You approve every word before it goes live.",
     about: "The Charlotte Observer is the daily newspaper of Charlotte, North Carolina, published by McClatchy. It covers local news, business, politics, sport and opinion across the Charlotte region.",
     why: "The Observer is where Charlotte reads about its own economy and growth, so a feature there reaches local customers, employers, investors and civic leaders in a title they already know.",
     audience: "Charlotte and North Carolina founders, business owners, bankers and finance professionals, physicians, lawyers, developers, and civic and nonprofit leaders.",
-    routes: "There are two ways in. You can approach the Observer yourself: submit a story to the newsroom or the reporter who covers your subject, or send an op-ed through the route the paper lists on its own site. That route is free, but it is slow, there is no promise of a reply, and the editors decide what runs. The second way is to work with DNA. We develop the angle with you, write the feature to the Observer's standard, and manage the placement. You approve every word before it goes live, and we will tell you plainly if your story would sit better somewhere else.",
+    routes: "There are two ways in. You can approach the Observer yourself: its site has separate pages to submit a news tip, a letter and an op-ed, and the op-ed form allows up to 700 words and asks how you are connected to the subject (checked 30 November 2026). That route is free, but the paper says it cannot acknowledge op-eds it does not use, and the editors decide what runs. The second way is to work with DNA. We develop the angle with you, write the feature to the Observer's standard, and manage the placement. You approve every word before it goes live, and we will tell you plainly if your story would sit better somewhere else.",
     story: "The Observer covers a fast-growing city, so stories about change land well. Its business pages suit founders and executives in finance, property and the region's growing employers, explaining what a decision means for jobs, customers or the city. Its opinion pages suit one clear argument on a live Charlotte or North Carolina issue from someone with real standing, such as housing, transport or schools. Its local news suits businesses rooted in a named neighbourhood or nearby town. Strong pieces carry named people, concrete detail and a reason a Charlotte reader should care now. National commentary with a Charlotte name added, or promotion presented as opinion, does not fit.",
   },
   {
@@ -2521,13 +2522,13 @@ export const OUTLETS: Outlet[] = [
     guideSlug: "how-to-get-featured-in-teen-vogue",
     name: "Teen Vogue",
     title: "Get Featured in Teen Vogue | DNA PR",
-    metaDescription: "How to get featured in Teen Vogue: pitching an op-ed or article, what its fashion, beauty and culture editors want, and how DNA writes a story you approve.",
+    metaDescription: "How to get featured in Teen Vogue: its official pitching guidance, the four sections taking op-ed and reported pitches, and how DNA develops your story.",
     subhead: "Fashion, beauty and culture stories for a young audience",
     value: "We write a custom feature about you and manage the placement. You approve every word before it goes live.",
     about: "Teen Vogue is a Condé Nast title, launched as a younger sister to Vogue. It covers fashion, beauty, entertainment and culture for a young audience, and became known for pairing that with coverage of politics, identity and social issues.",
     why: "Teen Vogue speaks directly to young readers who are forming their tastes and loyalties, so a feature there puts a brand or founder in front of a generation of future customers in a name they recognise.",
     audience: "Fashion and beauty founders, young entrepreneurs, designers, creators, musicians, activists and brands built for a Gen Z audience.",
-    routes: "There are two ways in. The first is to pitch Teen Vogue yourself. Its editors look after defined areas such as fashion, beauty, entertainment and culture, so the practical route is a short pitch to the editor who covers your subject, or through any contributor route the site lists. That is free, but it is slow, there is no promise of a reply, and the editors decide what runs. The second way is to work with DNA. We develop the angle with you, write the story to Teen Vogue's standard and manage the placement. You approve every word before it goes live, and we tell you plainly if your story would suit a different title better.",
+    routes: "There are two ways in. The first is to pitch Teen Vogue yourself. Its own \"How to Pitch Editors at Teen Vogue\" page says it regularly relies on freelancers and takes reported and op-ed pitches across Culture, Identity, Style and Politics, and it lists the editors to email (checked 30 November 2026). It asks for a headline-style subject line starting \"Pitch:\", a few clear sentences on the story and your sources, and a short bio. That is free, but the editors decide what runs and they cannot reply to every pitch. The second way is to work with DNA. We develop the angle with you, write the story to Teen Vogue's standard and manage the placement. You approve every word before it goes live, and we tell you plainly if your story would suit a different title better.",
     story: "Teen Vogue readers are young, culturally engaged and quick to spot anything that feels like a sales pitch, so the story has to be about something real. A young founder building a fashion or beauty brand with a clear point of view, a designer working with sustainable or inclusive sizing, a musician or creator with a story behind the work, or an activist with first-hand experience of an issue all fit. Strong pieces have a distinctive voice, a person at the centre and a reason a young reader would share them. Corporate announcements, generic product launches and stories with no connection to youth culture do not suit Teen Vogue.",
   },
   {
