@@ -11,9 +11,9 @@ export default function MomentumArticlesPage() {
   return (
     <ArticlesPage
       plan="Momentum"
-      tagline="1 full Standard feature article every month — published across the Standard network below."
-      tiers={[{ name: "Standard", detail: "1 feature every month", groups: STANDARD }]}
-      perMonth={{ value: "1/mo", label: "Standard feature" }}
+      tagline="2 Standard features every month, 6 in your first three months, on the Standard outlets below."
+      tiers={[{ name: "Standard", detail: "2 features every month", groups: STANDARD }]}
+      perMonth={{ value: "2/mo", label: "Standard features" }}
     />
   );
 }

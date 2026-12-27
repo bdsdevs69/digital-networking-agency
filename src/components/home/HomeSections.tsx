@@ -588,7 +588,7 @@ export function Process() {
 
 /* ═══ [03] SERVICES — pale lime, heavy ruled list ═════════════ */
 const SERVICES = [
-  { title: "Monthly Packages", tag: "Foundation → Platinum", body: "Ongoing PR with consistent placements, a dedicated team, and a strategy that compounds month over month.", href: "/services#packages" },
+  { title: "Monthly Packages", tag: "Momentum → Authority", body: "Ongoing PR with consistent placements, a dedicated team, and a strategy that compounds month over month.", href: "/services#packages" },
   { title: "A La Carte", tag: "Single features", body: "One bespoke, high-impact article written to your niche and placed in the outlet you want. Maximum visibility, short term.", href: "/services#alacarte" },
   { title: "DNA Prime", tag: "Premium strategy", body: "Our flagship long-game — top-tier placements, SEO, AI reputation management and media training that makes you the name.", href: "/services#prime" },
   { title: "Elite Branding", tag: "Beyond PR", body: "Websites, ads, design, social and SEO — everything around the coverage so the attention actually converts.", href: "/services#branding" }

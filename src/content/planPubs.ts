@@ -10,11 +10,11 @@ export const STANDARD: Group[] = [
   {
     category: "Power Network",
     pubs: [
-      { name: "MSN", dr: 94, url: "https://msn.com" },
+      { name: "Medium", url: "https://medium.com" },
       { name: "Business Insider", dr: 92, url: "https://businessinsider.com" },
       { name: "TechBullion", dr: 81, url: "https://techbullion.com" },
       { name: "New York Weekly", dr: 74, url: "https://nyweekly.com" },
-      { name: "Los Angeles Wire", dr: 64, url: "https://losangeleswire.com" },
+      { name: "LA Wire", dr: 64, url: "https://losangeleswire.com" },
       { name: "CEO Weekly", dr: 62, url: "https://ceoweekly.com" },
       { name: "Kivo Daily", dr: 62, url: "https://kivodaily.com" },
       { name: "US Reporter", dr: 59, url: "https://usreporter.com" }
@@ -29,8 +29,8 @@ export const STANDARD: Group[] = [
       { name: "Wall Street Times", dr: 52, url: "https://wallstreettimes.com" },
       { name: "World Reporter", dr: 51, url: "https://worldreporter.com" },
       { name: "Real Estate Today", dr: 50, url: "https://realestatetoday.com" },
-      { name: "US Insider", dr: 49, url: "https://usinsider.com" },
-      { name: "The American News", dr: 18, url: "https://theamericannews.com" }
+      { name: "Times Square Journal", url: "https://timesquarejournal.com" },
+      { name: "ICON USA", url: "https://theiconusa.com" }
     ]
   },
   {
@@ -43,9 +43,7 @@ export const STANDARD: Group[] = [
       { name: "The Chicago Journal", dr: 54, url: "https://thechicagojournal.com" },
       { name: "Portland News", dr: 53, url: "https://portlandnews.com" },
       { name: "Texas Today", dr: 53, url: "https://texastoday.com" },
-      { name: "New York Wire", dr: 49, url: "https://newyorkwire.com" },
-      { name: "California Gazette", dr: 27, url: "https://californiagazette.com" },
-      { name: "California Observer", dr: 27, url: "https://californiaobserver.com" }
+      { name: "New York Wire", dr: 49, url: "https://newyorkwire.com" }
     ]
   },
   {
@@ -61,8 +59,9 @@ export const STANDARD: Group[] = [
       { name: "Famous Times", dr: 52, url: "https://famoustimes.com" },
       { name: "BLK News", dr: 51, url: "https://blknews.com" },
       { name: "Net Worth", dr: 51, url: "https://networth.com" },
-      { name: "Entertainment Monthly News", dr: 49, url: "https://entertainmentmonthlynews.com" },
-      { name: "Influencer Daily", dr: 48, url: "https://influencerdaily.com" }
+      { name: "Fluenciaga", url: "https://fluenciaga.com" },
+      { name: "Josepvinaixa", url: "https://www.josepvinaixa.com" },
+      { name: "LA Entertainment Weekly", url: "https://laentertainmentweekly.com" }
     ]
   }
 ];
@@ -75,8 +74,8 @@ export const PREMIER: Group[] = [
       { name: "AP News", dr: 91, url: "https://apnews.com" },
       { name: "Benzinga", dr: 86, url: "https://benzinga.com" },
       { name: "Digital Journal", dr: 86, url: "https://digitaljournal.com" },
-      { name: "IB Times (AP)", dr: 59, url: "https://ibtimes.com" },
-      { name: "Apple News (via Grit Daily)", dr: 58, url: "https://apple.news" }
+      { name: "IB Times", dr: 59, url: "https://ibtimes.com" },
+      { name: "Apple News via Grit Daily", dr: 58, url: "https://apple.news" }
     ]
   },
   {
@@ -85,17 +84,23 @@ export const PREMIER: Group[] = [
       { name: "CEO World Biz", dr: 63, url: "https://ceoworld.biz" },
       { name: "Grit Daily", dr: 60, url: "https://gritdaily.com" },
       { name: "CEO Official Magazine", dr: 54, url: "https://ceofficialmag.com" },
-      { name: "Financial Tech Times", dr: 53, url: "https://financialtechtimes.com" }
+      { name: "Financial Tech Times", dr: 53, url: "https://financialtechtimes.com" },
+      { name: "Business Web" },
+      { name: "Psychreg", url: "https://www.psychreg.org" },
+      { name: "Chiang Rai Times", url: "https://www.chiangraitimes.com" }
     ]
   },
   {
-    category: "Lifestyle & Wealth",
+    category: "Lifestyle, Wealth & Culture",
     pubs: [
       { name: "Distractify", dr: 62, url: "https://distractify.com" },
       { name: "NY Magazine", dr: 57, url: "https://ny-magazine.com" },
       { name: "Dubai Weekly", dr: 56, url: "https://dubaiweekly.com" },
       { name: "High Net Worth Magazine", dr: 55, url: "https://highnetworthmag.com" },
-      { name: "Net Worth.US", dr: 52, url: "https://networth.us" }
+      { name: "Net Worth.US", dr: 52, url: "https://networth.us" },
+      { name: "The Hype Magazine", url: "https://www.thehypemagazine.com" },
+      { name: "My Face Hunter", url: "https://www.myfacehunter.com" },
+      { name: "Now Entertainment", url: "https://nowentertainment.net" }
     ]
   }
 ];
@@ -104,13 +109,14 @@ export const FLAGSHIP: Group[] = [
   {
     category: "Flagship & National",
     pubs: [
+      { name: "Entrepreneur.com", url: "https://www.entrepreneur.com" },
       { name: "Investing.com", dr: 94, url: "https://investing.com" },
       { name: "USA Today", dr: 92, url: "https://usatoday.com" },
       { name: "Galore Magazine", dr: 83, url: "https://galoremag.com" },
-      { name: "OK Magazine", dr: 81, url: "https://okmagazine.com" },
+      { name: "OK! Magazine", dr: 81, url: "https://okmagazine.com" },
       { name: "Radar Online", dr: 78, url: "https://radaronline.com" },
-      { name: "Harper's Bazaar (Australia)", dr: 74, url: "https://harpersbazaar.com.au" },
-      { name: "Rolling Stone (UK)", dr: 72, url: "https://rollingstone.co.uk" }
+      { name: "Harper’s Bazaar Australia", dr: 74, url: "https://harpersbazaar.com.au" },
+      { name: "Rolling Stone UK", dr: 72, url: "https://rollingstone.co.uk" }
     ]
   },
   {

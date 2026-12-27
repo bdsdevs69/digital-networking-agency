@@ -54,7 +54,7 @@ const CATEGORIES: Cat[] = [
       },
       {
         q: "Is there a long contract?",
-        a: "Our Foundation tier has no minimum commitment. Higher tiers have a short minimum so we can build momentum — but no long lock-ins.",
+        a: "Momentum has no minimum commitment. Spotlight and Authority have a 3-month minimum, then run month to month, so there are no long lock-ins.",
       },
       {
         q: "What's included in a package?",

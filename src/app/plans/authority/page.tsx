@@ -11,13 +11,13 @@ export default function AuthorityArticlesPage() {
   return (
     <ArticlesPage
       plan="Authority"
-      tagline="1 Standard + 1 Premier feature every month, plus 1 Flagship feature within 3 months — across all three networks below."
+      tagline="2 Premier and 2 Standard features every month, 1 Flagship feature within three months and cover features on Times Square Journal, ICON USA and Fluenciaga: 15 features and 3 covers in three months."
       tiers={[
         { name: "Flagship", detail: "1 feature within 3 months", groups: FLAGSHIP },
-        { name: "Premier", detail: "1 feature every month", groups: PREMIER },
-        { name: "Standard", detail: "1 feature every month", groups: STANDARD },
+        { name: "Premier", detail: "2 features every month", groups: PREMIER },
+        { name: "Standard", detail: "2 features every month", groups: STANDARD },
       ]}
-      perMonth={{ value: "2/mo", label: "+ 1 Flagship within 3 months" }}
+      perMonth={{ value: "4/mo", label: "+ 1 Flagship within 3 months" }}
     />
   );
 }

@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { getAllReviews } from "@/components/landing/sections";
+import { Rail } from "@/components/home/Rail";
+import hs from "@/components/home/home.module.css";
+import { CASE_STUDIES } from "@/content/caseStudies";
+import { focal } from "@/lib/focal";
 import s from "./services.module.css";
 
 const SITE = "https://www.digitalnetworkingagency.com";
@@ -21,7 +26,9 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ServicesPage() {
+export default async function ServicesPage() {
+  // client reviews given to us directly — Trustpilot's guidelines bar showing theirs outside official widgets
+  const reviews = (await getAllReviews()).slice(0, 3);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -106,38 +113,98 @@ export default function ServicesPage() {
         <div className="v-wrap">
           <div className="v-head">
             <div>
-              <span className="v-label">02 · DNA Prime — tiered plans</span>
+              <span className="v-label">02 · PR plans</span>
               <h2 className="v-h2">
-                Choose your <span className="v-hl">package.</span>
+                Choose your <span className="v-hl">plan.</span>
               </h2>
             </div>
             <p className={`v-lede ${s.darkLede}`}>
-              Every plan is quoted to your goals — which outlets you want, how many
-              placements, and how much writing is involved.
+              Three plans, built around how many stories you want and how big the
+              outlets are. Book a call and we&apos;ll match you to the right one.
             </p>
           </div>
           <div className={s.pkgs}>
             {PACKAGES.map((pk) => (
               <article key={pk.name} className={`${s.pkg} ${pk.feat ? s.pkgFeat : ""}`}>
-                {pk.feat ? <span className={s.pkgFlag}>Most chosen</span> : null}
                 <span className={s.pkgTier}>{pk.tier}</span>
                 <h3 className={s.pkgName}>{pk.name}</h3>
                 <span className={s.pkgTag}>{pk.tag}</span>
                 <div className={s.pkgPrice}>
-                  Custom <small>quote</small>
+                  {pk.big} <small>{pk.bigLabel}</small>
                 </div>
                 <span className={s.pkgCommit}>{pk.commit}</span>
                 <ul className={s.pkgList}>
                   {pk.items.map((it) => <li key={it}>{it}</li>)}
                 </ul>
                 <div className={s.pkgPubs}>
-                  <span>Target publications</span>
+                  <span>Example outlets</span>
                   {pk.pubs}
                 </div>
                 <Link href="/contact" className={`v-btn ${pk.feat ? "" : "v-btn--dark"} ${s.pkgBtn}`}>
                   Get started <Arrow />
                 </Link>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── proof: case studies + client reviews ──────────────── */}
+      <section className="v-sec" id="proof">
+        <Rail
+          label="Client case studies"
+          head={
+            <>
+              <span className="v-label v-label--lime">Proof of authority</span>
+              <h2 className="v-h2">
+                Real clients. <span className="v-hl">Real press.</span>
+              </h2>
+            </>
+          }
+        >
+          {CASE_STUDIES.slice(0, 10).map((c) => (
+            <Link key={c.slug} className={hs.work} href={`/case-studies/${c.slug}`}>
+              <span className={hs.workImg}>
+                <img src={c.image} alt="" loading="lazy" style={{ objectPosition: focal(c.image) }} />
+              </span>
+              <span className={hs.workBody}>
+                <span className={hs.workMeta}>
+                  <span className={hs.workOutlet}>{c.outlet}</span>
+                </span>
+                <span className={hs.workHead}>{c.name}</span>
+                <span className={s.csRole}>{c.role}</span>
+                <span className={hs.workRead}>Read the case study &rarr;</span>
+              </span>
+            </Link>
+          ))}
+        </Rail>
+
+        <div className={`v-wrap ${s.revWrap}`}>
+          <div className="v-head">
+            <div>
+              <span className="v-label v-label--lime">Client reviews</span>
+              <h2 className="v-h2">
+                In their <span className="v-hl">own words.</span>
+              </h2>
+            </div>
+            <div className={s.revLinks}>
+              <Link className="v-btn v-btn--ghost" href="/case-studies">
+                All case studies <Arrow />
+              </Link>
+              <Link className="v-btn v-btn--ghost" href="/reviews">
+                Read more reviews <Arrow />
+              </Link>
+            </div>
+          </div>
+          <div className={s.reviews}>
+            {reviews.map((r, i) => (
+              <figure key={`${r.name}-${i}`} className={s.review}>
+                <blockquote className={s.rBody}>{r.text}</blockquote>
+                <figcaption className={s.rWho}>
+                  <span className={s.rAv} aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>
+                  {r.name}
+                </figcaption>
+              </figure>
             ))}
           </div>
         </div>
@@ -201,12 +268,17 @@ export default function ServicesPage() {
 
           <div className={s.worked}>
             <span className="v-label">Brands we&rsquo;ve worked with</span>
+            {/* a running strip: the set is repeated so the loop never shows a gap */}
             <div className={s.workedRow}>
-              {WORKED.map((b) => (
-                <span key={b.alt} className={s.workedTile}>
-                  <img src={b.src} alt={b.alt} loading="lazy" />
-                </span>
-              ))}
+              <div className={s.workedTrack}>
+                {[0, 1, 2, 3].flatMap((k) =>
+                  WORKED.map((b) => (
+                    <span key={`${k}-${b.alt}`} className={s.workedTile} aria-hidden={k > 0 || undefined}>
+                      <img src={b.src} alt={k > 0 ? "" : b.alt} loading="lazy" />
+                    </span>
+                  )),
+                )}
+              </div>
             </div>
           </div>
         </div>
@@ -236,21 +308,25 @@ const ALC_STEPS = [
   { t: "Pitch & Publish", d: "After approval, we pitch to high-end outlets. Once accepted, your article lives permanently online." },
 ];
 
+// The same three plans as /plans (2027), shown here without prices.
 const PACKAGES = [
   {
-    tier: "Tier 1", name: "Foundation", tag: "Establishing trust", commit: "No minimum commitment", feat: false,
-    items: ["Targeted Publication Pitches", "Pitching and Story Creation", "Media Relations Team", "Media Relations Strategy", "Market Research", "Writing Team", "Digital Publication Pitching"],
-    pubs: "NY Weekly, Miami Wire, Music Observer, WallStreet Times, Celebrity News, The Chicago Journal, Women's Journal, Voyage New York, CEO Weekly",
+    tier: "Plan 1", name: "Momentum", tag: "Stay visible with two new stories every month", commit: "Cancel anytime", feat: false,
+    big: "6", bigLabel: "features in three months",
+    items: ["2 Standard features every month", "Instagram post every month", "4 LinkedIn posts a month, written from your articles", "Marketing tools to share every feature", "You approve every word before it goes live"],
+    pubs: "New York Weekly, TechBullion, CEO Weekly, Wall Street Times, Business Insider, Women's Journal and more",
   },
   {
-    tier: "Tier 2", name: "Signature", tag: "Market dominance", commit: "Minimum 3 months", feat: true,
-    items: ["3× Targeted Publication Pitches", "1× Top Tier Publication", "3× Pitching and Story Creation", "Media Relations Team", "Media Relations Strategy", "Market Research", "Writing Team", "Digital Publication Pitching", "Contributor Opportunity Pitching"],
-    pubs: "Entrepreneur Tribune, Business Insider, Fox Interviewer, Kivo Daily, Los Angeles Wire, Texas Today, New York Wire, US Insider, US Reporter, BLK News, Benzinga, Digital Journal",
+    tier: "Plan 2", name: "Spotlight", tag: "Bigger outlets, two covers and a live interview", commit: "3-month minimum, then monthly", feat: true,
+    big: "13", bigLabel: "features and 2 covers in three months",
+    items: ["2 Premier and 2 Standard features every month", "Cover features on Times Square Journal and ICON USA", "1 live video interview, plus 5 clips", "1 extra feature", "4 LinkedIn posts, Instagram post, Reel and carousel every month", "Interview prep call and a designed media kit"],
+    pubs: "Yahoo Finance, AP News, Benzinga, Digital Journal, CEO World Biz, Grit Daily and more, plus the Standard outlets",
   },
   {
-    tier: "Tier 3", name: "Platinum", tag: "Category leadership", commit: "Minimum 3 months", feat: false,
-    items: ["5× Targeted Publication Pitches", "5× Pitching and Story Creation", "1× Top-Tier Publication Pitch", "Contributor Opportunity Pitching", "Podcast and Radio Pitching", "Print Publication Pitching", "Ghostwriting", "Television Pitching", "Media Training"],
-    pubs: "Hudson Weekly, Yahoo Finance, Australian Times, New York Reporter, CEO World Biz, Reality Times, OK! Magazine, Elle, Billboard, Podcast (1M+ subscriber channel)",
+    tier: "Plan 3", name: "Authority", tag: "A Flagship feature, three covers and your own case study", commit: "3-month minimum, then monthly", feat: false,
+    big: "15", bigLabel: "features and 3 covers in three months",
+    items: ["Everything in Spotlight", "1 Flagship feature within three months", "Cover features on Times Square Journal, ICON USA and Fluenciaga", "2 video interviews, plus 10 clips", "2 extra features", "Case study on our site, linked to yours for SEO", "Press page, podcast pitching and a quarterly strategy call", "Your cover, framed"],
+    pubs: "Entrepreneur.com, USA Today, Investing.com, Rolling Stone UK, Harper's Bazaar Australia, OK! Magazine and more, plus the Premier and Standard outlets",
   },
 ];
 
@@ -278,9 +354,9 @@ const BRANDING = [
 ];
 
 const WORKED = [
-  { src: "/techcon-removebg-preview.webp", alt: "TechCon SoCal" },
-  { src: "/grit-brokerage-logo-Picsart-BackgroundRemover.webp", alt: "Grit Brokerage" },
-  { src: "/brede_ciapciak-removebg-preview.webp", alt: "Brede Ciapciak Dental" },
-  { src: "/Sj-removebg-preview.webp", alt: "Interior Design & Real Estate Service" },
-  { src: "/beverly-removebg-preview.webp", alt: "Beverly" },
+  { src: "/techcon-removebg-preview-trim.webp", alt: "TechCon SoCal" },
+  { src: "/grit-brokerage-logo-Picsart-BackgroundRemover-trim.webp", alt: "Grit Brokerage" },
+  { src: "/brede_ciapciak-removebg-preview-trim.webp", alt: "Brede Ciapciak Dental" },
+  { src: "/Sj-removebg-preview-trim.webp", alt: "Interior Design & Real Estate Service" },
+  { src: "/beverly-removebg-preview-trim.webp", alt: "Beverly" },
 ];

@@ -2,7 +2,8 @@ import Link from "next/link";
 import a from "./articles.module.css";
 import { FunkyCta } from "@/components/FunkyCta";
 
-export type Pub = { name: string; dr: number; url?: string; note?: string };
+/** dr is left out where we have no measured domain rating (never guessed) */
+export type Pub = { name: string; dr?: number; url?: string; note?: string };
 export type Group = { category: string; pubs: Pub[] };
 /** One level of a plan, e.g. "Premier — 1 feature every month", with its outlets. */
 export type Tier = { name: string; detail: string; groups: Group[] };
@@ -17,6 +18,9 @@ function logoFor(url?: string): string | null {
     return null;
   }
 }
+
+const SAMPLE =
+  "These are some of the outlets your features can run on, not the full list. Depending on your story, a feature can also run somewhere else.";
 
 export function ArticlesPage({
   plan,
@@ -33,7 +37,7 @@ export function ArticlesPage({
 }) {
   const allPubs = tiers.flatMap((t) => t.groups.flatMap((g) => g.pubs));
   const total = allPubs.length;
-  const topDr = allPubs.reduce((m, p) => Math.max(m, p.dr), 0);
+  const topDr = allPubs.reduce((m, p) => Math.max(m, p.dr ?? 0), 0);
 
   return (
     <main className={a.page}>
@@ -70,6 +74,8 @@ export function ArticlesPage({
 
       <section className="v-sec v-light v-panel" style={{ paddingTop: "clamp(2.5rem, 5vw, 4rem)" }}>
         <div className="v-wrap">
+          {/* the lists are examples, never a promise of these exact outlets */}
+          <p className={a.note}>{SAMPLE}</p>
           {note ? <p className={a.note}>{note}</p> : null}
           {tiers.map((t) => (
             <div className={a.tier} key={t.name}>
@@ -96,7 +102,7 @@ export function ArticlesPage({
                       </span>
                       <span className={a.pubMeta}>
                         {p.note ? <span className={a.pubNote}>{p.note}</span> : null}
-                        <span className={a.dr}>DR {p.dr}</span>
+                        {p.dr ? <span className={a.dr}>DR {p.dr}</span> : null}
                         {p.url ? <span className={a.go} aria-hidden="true">↗</span> : null}
                       </span>
                     </>
@@ -116,7 +122,7 @@ export function ArticlesPage({
           ))}
 
           <div className={a.cta}>
-            <p>These are live, indexed publications — every feature stays online permanently.</p>
+            <p>Every feature stays online, indexed and searchable, wherever it runs.</p>
             <FunkyCta href="/plans#plans" label="Choose your plan" />
           </div>
         </div>
