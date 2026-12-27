@@ -1,0 +1,1367 @@
+{
+ "msn": {
+  "visits": 383293593,
+  "dr": 92,
+  "country": "United States",
+  "topic": "News",
+  "domain": "msn.com"
+ },
+ "usa-today": {
+  "visits": 88443987,
+  "dr": 92,
+  "country": "United States",
+  "topic": "News",
+  "domain": "usatoday.com"
+ },
+ "benzinga": {
+  "visits": 3748305,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "benzinga.com"
+ },
+ "digital-journal": {
+  "visits": 146499,
+  "dr": 86,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "digitaljournal.com"
+ },
+ "international-business-times": {
+  "visits": 573647,
+  "dr": 85,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "ibtimes.com"
+ },
+ "entrepreneur": {
+  "visits": 1713358,
+  "dr": 91,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "entrepreneur.com"
+ },
+ "business-insider": {
+  "visits": 38662783,
+  "dr": 92,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "businessinsider.com"
+ },
+ "arabian-business": {
+  "visits": 876874,
+  "dr": 80,
+  "country": "UAE",
+  "topic": "Business",
+  "domain": "arabianbusiness.com"
+ },
+ "gulf-news": {
+  "visits": 10421015,
+  "dr": 85,
+  "country": "UAE",
+  "topic": "News",
+  "domain": "gulfnews.com"
+ },
+ "esquire-middle-east": {
+  "visits": 118686,
+  "dr": 69,
+  "country": "UAE",
+  "topic": "Fashion",
+  "domain": "esquireme.com"
+ },
+ "harpers-bazaar-arabia": {
+  "visits": 213835,
+  "dr": 74,
+  "country": "UAE",
+  "topic": "Fashion",
+  "domain": "harpersbazaararabia.com"
+ },
+ "mens-health-australia": {
+  "visits": 161813,
+  "dr": 63,
+  "country": "Australia",
+  "topic": "Lifestyle",
+  "domain": "menshealth.com.au"
+ },
+ "harpers-bazaar-australia": {
+  "visits": 415863,
+  "dr": 74,
+  "country": "Australia",
+  "topic": "Fashion",
+  "domain": "harpersbazaar.com.au"
+ },
+ "canberra-times": {
+  "visits": 1389632,
+  "dr": 80,
+  "country": "Australia",
+  "topic": "News",
+  "domain": "canberratimes.com.au"
+ },
+ "financial-post": {
+  "visits": 1824975,
+  "dr": 85,
+  "country": "Canada",
+  "topic": "Business",
+  "domain": "financialpost.com"
+ },
+ "national-post": {
+  "visits": 6560674,
+  "dr": 85,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "nationalpost.com"
+ },
+ "toronto-sun": {
+  "visits": 4431238,
+  "dr": 81,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "torontosun.com"
+ },
+ "montreal-gazette": {
+  "visits": 1725760,
+  "dr": 80,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "montrealgazette.com"
+ },
+ "vancouver-sun": {
+  "visits": 1999113,
+  "dr": 83,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "vancouversun.com"
+ },
+ "elle-canada": {
+  "visits": 204579,
+  "dr": 75,
+  "country": "Canada",
+  "topic": "Fashion",
+  "domain": "ellecanada.com"
+ },
+ "independent": {
+  "visits": 56078500,
+  "dr": 91,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "independent.co.uk"
+ },
+ "rolling-stone-uk": {
+  "visits": 187465,
+  "dr": 72,
+  "country": "United Kingdom",
+  "topic": "Entertainment",
+  "domain": "rollingstone.co.uk"
+ },
+ "hollywood-reporter": {
+  "visits": 21370388,
+  "dr": 90,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "hollywoodreporter.com"
+ },
+ "lawyers-weekly": {
+  "visits": 177274,
+  "dr": 72,
+  "country": "Australia",
+  "topic": "Business",
+  "domain": "lawyersweekly.com.au"
+ },
+ "maxim": {
+  "visits": 2035969,
+  "dr": 77,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "maxim.com"
+ },
+ "ceo-world-biz": {
+  "visits": 148371,
+  "dr": 79,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "ceoworld.biz"
+ },
+ "investing-com": {
+  "visits": 132661435,
+  "dr": 89,
+  "country": "International",
+  "topic": "Business",
+  "domain": "investing.com"
+ },
+ "allure": {
+  "visits": 4618520,
+  "dr": 87,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "allure.com"
+ },
+ "glamour": {
+  "visits": 3076230,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "glamour.com"
+ },
+ "architectural-digest": {
+  "visits": 3807889,
+  "dr": 90,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "architecturaldigest.com"
+ },
+ "us-weekly": {
+  "visits": 12084182,
+  "dr": 84,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "usmagazine.com"
+ },
+ "ok-magazine": {
+  "visits": 1270465,
+  "dr": 76,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "okmagazine.com"
+ },
+ "hollywood-life": {
+  "visits": 1107240,
+  "dr": 78,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "hollywoodlife.com"
+ },
+ "womans-world": {
+  "visits": 2474032,
+  "dr": 76,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "womansworld.com"
+ },
+ "los-angeles-times": {
+  "visits": 24819893,
+  "dr": 92,
+  "country": "United States",
+  "topic": "News",
+  "domain": "latimes.com"
+ },
+ "muscle-and-fitness": {
+  "visits": 722328,
+  "dr": 76,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "muscleandfitness.com"
+ },
+ "flaunt": {
+  "visits": 1588054,
+  "dr": 77,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "flaunt.com"
+ },
+ "forbes-colombia": {
+  "visits": 364785,
+  "dr": 75,
+  "country": "Colombia",
+  "topic": "Business",
+  "domain": "forbes.co"
+ },
+ "galore-magazine": {
+  "visits": 50090,
+  "dr": 69,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "galoremag.com"
+ },
+ "radar-online": {
+  "visits": 1714764,
+  "dr": 78,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "radaronline.com"
+ },
+ "distractify": {
+  "visits": 703406,
+  "dr": 76,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "distractify.com"
+ },
+ "grit-daily": {
+  "visits": 88824,
+  "dr": 76,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "gritdaily.com"
+ },
+ "techbullion": {
+  "visits": 112392,
+  "dr": 81,
+  "country": "United Kingdom",
+  "topic": "Tech",
+  "domain": "techbullion.com"
+ },
+ "calgary-herald": {
+  "visits": 1508111,
+  "dr": 81,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "calgaryherald.com"
+ },
+ "cbr": {
+  "visits": 22126245,
+  "dr": 80,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "cbr.com"
+ },
+ "chicago-tribune": {
+  "visits": 9837683,
+  "dr": 90,
+  "country": "United States",
+  "topic": "News",
+  "domain": "chicagotribune.com"
+ },
+ "collider": {
+  "visits": 25728243,
+  "dr": 83,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "collider.com"
+ },
+ "earmilk": {
+  "visits": 36308,
+  "dr": 74,
+  "country": "International",
+  "topic": "Entertainment",
+  "domain": "earmilk.com"
+ },
+ "evening-standard": {
+  "visits": 12196301,
+  "dr": 89,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "standard.co.uk"
+ },
+ "game-rant": {
+  "visits": 24359631,
+  "dr": 81,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "gamerant.com"
+ },
+ "hackernoon": {
+  "visits": 767854,
+  "dr": 87,
+  "country": "International",
+  "topic": "Tech",
+  "domain": "hackernoon.com"
+ },
+ "la-weekly": {
+  "visits": 635252,
+  "dr": 84,
+  "country": "United States",
+  "topic": "News",
+  "domain": "laweekly.com"
+ },
+ "medium": {
+  "visits": 57784026,
+  "dr": 94,
+  "country": "International",
+  "topic": "Tech",
+  "domain": "medium.com"
+ },
+ "pitchfork": {
+  "visits": 9894573,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "pitchfork.com"
+ },
+ "polygon": {
+  "visits": 13717527,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "polygon.com"
+ },
+ "readers-digest": {
+  "visits": 4086927,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "rd.com"
+ },
+ "richmond-times-dispatch": {
+  "visits": 743820,
+  "dr": 81,
+  "country": "United States",
+  "topic": "News",
+  "domain": "richmond.com"
+ },
+ "screen-rant": {
+  "visits": 40183764,
+  "dr": 85,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "screenrant.com"
+ },
+ "wall-street-journal": {
+  "visits": 77859016,
+  "dr": 92,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "wsj.com"
+ },
+ "ai-journal": {
+  "visits": 155238,
+  "dr": 77,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "aijourn.com"
+ },
+ "arizona-daily-star": {
+  "visits": 1661156,
+  "dr": 81,
+  "country": "United States",
+  "topic": "News",
+  "domain": "tucson.com"
+ },
+ "asbury-park-press": {
+  "visits": 2081737,
+  "dr": 79,
+  "country": "United States",
+  "topic": "News",
+  "domain": "app.com"
+ },
+ "baltimore-sun": {
+  "visits": 2131419,
+  "dr": 86,
+  "country": "United States",
+  "topic": "News",
+  "domain": "baltimoresun.com"
+ },
+ "billings-gazette": {
+  "visits": 424248,
+  "dr": 76,
+  "country": "United States",
+  "topic": "News",
+  "domain": "billingsgazette.com"
+ },
+ "birds-and-blooms": {
+  "visits": 452559,
+  "dr": 71,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "birdsandblooms.com"
+ },
+ "boston-herald": {
+  "visits": 2625254,
+  "dr": 81,
+  "country": "United States",
+  "topic": "News",
+  "domain": "bostonherald.com"
+ },
+ "bournemouth-echo": {
+  "visits": 2637425,
+  "dr": 75,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "bournemouthecho.co.uk"
+ },
+ "broadwayworld": {
+  "visits": 3030197,
+  "dr": 88,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "broadwayworld.com"
+ },
+ "bucks-free-press": {
+  "visits": 824188,
+  "dr": 68,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "bucksfreepress.co.uk"
+ },
+ "bury-times": {
+  "visits": 335673,
+  "dr": 62,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "burytimes.co.uk"
+ },
+ "bustle": {
+  "visits": 4480737,
+  "dr": 88,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "bustle.com"
+ },
+ "cape-cod-times": {
+  "visits": 802705,
+  "dr": 77,
+  "country": "United States",
+  "topic": "News",
+  "domain": "capecodtimes.com"
+ },
+ "charlotte-observer": {
+  "visits": 2097073,
+  "dr": 82,
+  "country": "United States",
+  "topic": "News",
+  "domain": "charlotteobserver.com"
+ },
+ "clash": {
+  "visits": 315298,
+  "dr": 75,
+  "country": "United Kingdom",
+  "topic": "Entertainment",
+  "domain": "clashmusic.com"
+ },
+ "daily-echo": {
+  "visits": 3392463,
+  "dr": 74,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "dailyecho.co.uk"
+ },
+ "denver-post": {
+  "visits": 4406314,
+  "dr": 87,
+  "country": "United States",
+  "topic": "News",
+  "domain": "denverpost.com"
+ },
+ "des-moines-register": {
+  "visits": 1696340,
+  "dr": 82,
+  "country": "United States",
+  "topic": "News",
+  "domain": "desmoinesregister.com"
+ },
+ "detroit-free-press": {
+  "visits": 7173892,
+  "dr": 85,
+  "country": "United States",
+  "topic": "News",
+  "domain": "freep.com"
+ },
+ "detroit-news": {
+  "visits": 7089935,
+  "dr": 84,
+  "country": "United States",
+  "topic": "News",
+  "domain": "detroitnews.com"
+ },
+ "dorset-echo": {
+  "visits": 1850734,
+  "dr": 70,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "dorsetecho.co.uk"
+ },
+ "edmonton-journal": {
+  "visits": 1667197,
+  "dr": 78,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "edmontonjournal.com"
+ },
+ "elite-daily": {
+  "visits": 2141670,
+  "dr": 82,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "elitedaily.com"
+ },
+ "fort-worth-star-telegram": {
+  "visits": 1880822,
+  "dr": 80,
+  "country": "United States",
+  "topic": "News",
+  "domain": "star-telegram.com"
+ },
+ "golf-digest": {
+  "visits": 2574418,
+  "dr": 81,
+  "country": "United States",
+  "topic": "Sport",
+  "domain": "golfdigest.com"
+ },
+ "hartford-courant": {
+  "visits": 2527781,
+  "dr": 82,
+  "country": "United States",
+  "topic": "News",
+  "domain": "courant.com"
+ },
+ "kansas-city-star": {
+  "visits": 3152490,
+  "dr": 82,
+  "country": "United States",
+  "topic": "News",
+  "domain": "kansascity.com"
+ },
+ "kitsap-sun": {
+  "visits": 342255,
+  "dr": 73,
+  "country": "United States",
+  "topic": "News",
+  "domain": "kitsapsun.com"
+ },
+ "lancashire-telegraph": {
+  "visits": 2473383,
+  "dr": 73,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "lancashiretelegraph.co.uk"
+ },
+ "los-angeles-daily-news": {
+  "visits": 525473,
+  "dr": 80,
+  "country": "United States",
+  "topic": "News",
+  "domain": "dailynews.com"
+ },
+ "miami-herald": {
+  "visits": 4772451,
+  "dr": 86,
+  "country": "United States",
+  "topic": "News",
+  "domain": "miamiherald.com"
+ },
+ "milwaukee-journal-sentinel": {
+  "visits": 4876365,
+  "dr": 84,
+  "country": "United States",
+  "topic": "News",
+  "domain": "jsonline.com"
+ },
+ "new-statesman": {
+  "visits": 997181,
+  "dr": 84,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "newstatesman.com"
+ },
+ "new-york-post": {
+  "visits": 93382614,
+  "dr": 91,
+  "country": "United States",
+  "topic": "News",
+  "domain": "nypost.com"
+ },
+ "newcastle-herald": {
+  "visits": 959032,
+  "dr": 72,
+  "country": "Australia",
+  "topic": "News",
+  "domain": "newcastleherald.com.au"
+ },
+ "ny-daily-news": {
+  "visits": 4746612,
+  "dr": 88,
+  "country": "United States",
+  "topic": "News",
+  "domain": "nydailynews.com"
+ },
+ "oc-register": {
+  "visits": 2770579,
+  "dr": 84,
+  "country": "United States",
+  "topic": "News",
+  "domain": "ocregister.com"
+ },
+ "orlando-sentinel": {
+  "visits": 1985392,
+  "dr": 83,
+  "country": "United States",
+  "topic": "News",
+  "domain": "orlandosentinel.com"
+ },
+ "ottawa-citizen": {
+  "visits": 1140381,
+  "dr": 80,
+  "country": "Canada",
+  "topic": "News",
+  "domain": "ottawacitizen.com"
+ },
+ "paste-magazine": {
+  "visits": 1508149,
+  "dr": 82,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "pastemagazine.com"
+ },
+ "perez-hilton": {
+  "visits": 690969,
+  "dr": 75,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "perezhilton.com"
+ },
+ "reuters": {
+  "visits": 68805532,
+  "dr": 93,
+  "country": "International",
+  "topic": "News",
+  "domain": "reuters.com"
+ },
+ "rolling-stone": {
+  "visits": 12643821,
+  "dr": 90,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "rollingstone.com"
+ },
+ "san-diego-union-tribune": {
+  "visits": 2673991,
+  "dr": 86,
+  "country": "United States",
+  "topic": "News",
+  "domain": "sandiegouniontribune.com"
+ },
+ "scary-mommy": {
+  "visits": 1628467,
+  "dr": 79,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "scarymommy.com"
+ },
+ "sf-weekly": {
+  "visits": 58062,
+  "dr": 78,
+  "country": "United States",
+  "topic": "News",
+  "domain": "sfweekly.com"
+ },
+ "south-wales-argus": {
+  "visits": 2436958,
+  "dr": 72,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "southwalesargus.co.uk"
+ },
+ "sun-sentinel": {
+  "visits": 1658693,
+  "dr": 83,
+  "country": "United States",
+  "topic": "News",
+  "domain": "sun-sentinel.com"
+ },
+ "talksport": {
+  "visits": 9128798,
+  "dr": 79,
+  "country": "United Kingdom",
+  "topic": "Sport",
+  "domain": "talksport.com"
+ },
+ "tallahassee-democrat": {
+  "visits": 1292131,
+  "dr": 78,
+  "country": "United States",
+  "topic": "News",
+  "domain": "tallahassee.com"
+ },
+ "teen-vogue": {
+  "visits": 2925734,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "teenvogue.com"
+ },
+ "the-columbus-dispatch": {
+  "visits": 3044219,
+  "dr": 83,
+  "country": "United States",
+  "topic": "News",
+  "domain": "dispatch.com"
+ },
+ "the-morning-call": {
+  "visits": 1304084,
+  "dr": 78,
+  "country": "United States",
+  "topic": "News",
+  "domain": "mcall.com"
+ },
+ "the-times": {
+  "visits": 31633042,
+  "dr": 91,
+  "country": "United Kingdom",
+  "topic": "News",
+  "domain": "thetimes.com"
+ },
+ "time": {
+  "visits": 10876470,
+  "dr": 92,
+  "country": "United States",
+  "topic": "News",
+  "domain": "time.com"
+ },
+ "times-of-israel": {
+  "visits": 16930929,
+  "dr": 86,
+  "country": "Israel",
+  "topic": "News",
+  "domain": "timesofisrael.com"
+ },
+ "tulsa-world": {
+  "visits": 422478,
+  "dr": 79,
+  "country": "United States",
+  "topic": "News",
+  "domain": "tulsaworld.com"
+ },
+ "wisconsin-state-journal": {
+  "visits": 1166367,
+  "dr": 80,
+  "country": "United States",
+  "topic": "News",
+  "domain": "madison.com"
+ },
+ "1883-magazine": {
+  "visits": 129774,
+  "dr": 68,
+  "country": "United Kingdom",
+  "topic": "Entertainment",
+  "domain": "1883magazine.com"
+ },
+ "android-police": {
+  "visits": 5087980,
+  "dr": 83,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "androidpolice.com"
+ },
+ "ars-technica": {
+  "visits": 7134907,
+  "dr": 90,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "arstechnica.com"
+ },
+ "askmen": {
+  "visits": 247937,
+  "dr": 79,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "askmen.com"
+ },
+ "av-club": {
+  "visits": 5100660,
+  "dr": 82,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "avclub.com"
+ },
+ "barchart": {
+  "visits": 9473820,
+  "dr": 80,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "barchart.com"
+ },
+ "billboard-japan": {
+  "visits": 1185181,
+  "dr": 72,
+  "country": "Japan",
+  "topic": "Entertainment",
+  "domain": "billboard-japan.com"
+ },
+ "c-heads-magazine": {
+  "visits": 162208,
+  "dr": 67,
+  "country": "International",
+  "topic": "Fashion",
+  "domain": "c-heads.com"
+ },
+ "coindesk": {
+  "visits": 2900898,
+  "dr": 90,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "coindesk.com"
+ },
+ "conde-nast-traveler": {
+  "visits": 4106180,
+  "dr": 88,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "cntraveler.com"
+ },
+ "cosmopolitan-middle-east": {
+  "visits": 89758,
+  "dr": 70,
+  "country": "UAE",
+  "topic": "Fashion",
+  "domain": "cosmopolitanme.com"
+ },
+ "dazed-middle-east": {
+  "visits": 41778,
+  "dr": 52,
+  "country": "UAE",
+  "topic": "Fashion",
+  "domain": "dazed.me"
+ },
+ "decider": {
+  "visits": 5352110,
+  "dr": 77,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "decider.com"
+ },
+ "digital-trends": {
+  "visits": 2147140,
+  "dr": 89,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "digitaltrends.com"
+ },
+ "el-economista": {
+  "visits": 3520631,
+  "dr": 82,
+  "country": "Mexico",
+  "topic": "Business",
+  "domain": "eleconomista.com.mx"
+ },
+ "elle-india": {
+  "visits": 970975,
+  "dr": 73,
+  "country": "India",
+  "topic": "Fashion",
+  "domain": "elle.in"
+ },
+ "elle-quebec": {
+  "visits": 109258,
+  "dr": 65,
+  "country": "Canada",
+  "topic": "Fashion",
+  "domain": "ellequebec.com"
+ },
+ "elle-ukraine": {
+  "visits": 563468,
+  "dr": 70,
+  "country": "Ukraine",
+  "topic": "Fashion",
+  "domain": "elle.ua"
+ },
+ "emirates-woman": {
+  "visits": 63729,
+  "dr": 70,
+  "country": "UAE",
+  "topic": "Fashion",
+  "domain": "emirateswoman.com"
+ },
+ "esquire-australia": {
+  "visits": 125811,
+  "dr": 53,
+  "country": "Australia",
+  "topic": "Lifestyle",
+  "domain": "esquire.com.au"
+ },
+ "fashion-magazine": {
+  "visits": 177271,
+  "dr": 74,
+  "country": "Canada",
+  "topic": "Fashion",
+  "domain": "fashionmagazine.com"
+ },
+ "fashion-times": {
+  "visits": 25291,
+  "dr": 52,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "fashiontimes.com"
+ },
+ "fxstreet": {
+  "visits": 2031239,
+  "dr": 78,
+  "country": "International",
+  "topic": "Business",
+  "domain": "fxstreet.com"
+ },
+ "gq-south-africa": {
+  "visits": 99193,
+  "dr": 70,
+  "country": "South Africa",
+  "topic": "Fashion",
+  "domain": "gq.co.za"
+ },
+ "haute-time": {
+  "visits": 71630,
+  "dr": 45,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "hautetime.com"
+ },
+ "how-to-geek": {
+  "visits": 7042137,
+  "dr": 89,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "howtogeek.com"
+ },
+ "instyle-mexico": {
+  "visits": 158839,
+  "dr": 57,
+  "country": "Mexico",
+  "topic": "Fashion",
+  "domain": "instyle.mx"
+ },
+ "inverse": {
+  "visits": 1516300,
+  "dr": 83,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "inverse.com"
+ },
+ "jezebel": {
+  "visits": 1473469,
+  "dr": 82,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "jezebel.com"
+ },
+ "ladygunn": {
+  "visits": 46572,
+  "dr": 67,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "ladygunn.com"
+ },
+ "latestly": {
+  "visits": 4271994,
+  "dr": 77,
+  "country": "India",
+  "topic": "Entertainment",
+  "domain": "latestly.com"
+ },
+ "live-mint": {
+  "visits": 18737779,
+  "dr": 88,
+  "country": "India",
+  "topic": "Business",
+  "domain": "livemint.com"
+ },
+ "london-insider": {
+  "visits": 1077847,
+  "dr": 71,
+  "country": "United Kingdom",
+  "topic": "Business",
+  "domain": "londoninsider.co.uk"
+ },
+ "luxury-travel-magazine": {
+  "visits": 39178,
+  "dr": 73,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "luxurytravelmagazine.com"
+ },
+ "macworld": {
+  "visits": 1669659,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "macworld.com"
+ },
+ "makeuseof": {
+  "visits": 5525772,
+  "dr": 87,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "makeuseof.com"
+ },
+ "marie-claire-netherlands": {
+  "visits": 182733,
+  "dr": 56,
+  "country": "Netherlands",
+  "topic": "Fashion",
+  "domain": "marieclaire.nl"
+ },
+ "marie-claire-ukraine": {
+  "visits": 119632,
+  "dr": 59,
+  "country": "Ukraine",
+  "topic": "Fashion",
+  "domain": "marieclaire.ua"
+ },
+ "mediaite": {
+  "visits": 10499910,
+  "dr": 78,
+  "country": "United States",
+  "topic": "News",
+  "domain": "mediaite.com"
+ },
+ "mid-day": {
+  "visits": 3435075,
+  "dr": 80,
+  "country": "India",
+  "topic": "Entertainment",
+  "domain": "mid-day.com"
+ },
+ "morning-honey": {
+  "visits": 93251,
+  "dr": 49,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "morninghoney.com"
+ },
+ "movieweb": {
+  "visits": 15367441,
+  "dr": 78,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "movieweb.com"
+ },
+ "my-face-hunter": {
+  "visits": 21829,
+  "dr": 54,
+  "country": "International",
+  "topic": "Fashion",
+  "domain": "myfacehunter.com"
+ },
+ "naluda-magazine": {
+  "visits": 44210,
+  "dr": 57,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "naludamagazine.com"
+ },
+ "national-law-review": {
+  "visits": 1332199,
+  "dr": 86,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "natlawreview.com"
+ },
+ "notion-magazine": {
+  "visits": 90837,
+  "dr": 68,
+  "country": "United Kingdom",
+  "topic": "Entertainment",
+  "domain": "notion.online"
+ },
+ "nylon": {
+  "visits": 479814,
+  "dr": 80,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "nylon.com"
+ },
+ "page-six": {
+  "visits": 31972387,
+  "dr": 83,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "pagesix.com"
+ },
+ "pc-world": {
+  "visits": 2097831,
+  "dr": 88,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "pcworld.com"
+ },
+ "pocket-lint": {
+  "visits": 1947142,
+  "dr": 79,
+  "country": "International",
+  "topic": "Tech",
+  "domain": "pocket-lint.com"
+ },
+ "resident-magazine": {
+  "visits": 281911,
+  "dr": 72,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "resident.com"
+ },
+ "retail-insider": {
+  "visits": 173312,
+  "dr": 74,
+  "country": "Canada",
+  "topic": "Business",
+  "domain": "retail-insider.com"
+ },
+ "sheen-magazine": {
+  "visits": 33359,
+  "dr": 70,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "sheenmagazine.com"
+ },
+ "slashdot": {
+  "visits": 2590934,
+  "dr": 87,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "slashdot.org"
+ },
+ "soap-opera-digest": {
+  "visits": 1758422,
+  "dr": 58,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "soapoperadigest.com"
+ },
+ "sourceforge": {
+  "visits": 21756866,
+  "dr": 92,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "sourceforge.net"
+ },
+ "swagger-magazine": {
+  "visits": 78106,
+  "dr": 66,
+  "country": "Canada",
+  "topic": "Fashion",
+  "domain": "swaggermagazine.com"
+ },
+ "taste-of-home": {
+  "visits": 11003318,
+  "dr": 85,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "tasteofhome.com"
+ },
+ "tech-advisor": {
+  "visits": 1331010,
+  "dr": 81,
+  "country": "United Kingdom",
+  "topic": "Tech",
+  "domain": "techadvisor.com"
+ },
+ "techcrunch": {
+  "visits": 8029012,
+  "dr": 92,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "techcrunch.com"
+ },
+ "the-blast": {
+  "visits": 1424416,
+  "dr": 73,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "theblast.com"
+ },
+ "the-epoch-times": {
+  "visits": 15099702,
+  "dr": 83,
+  "country": "United States",
+  "topic": "News",
+  "domain": "theepochtimes.com"
+ },
+ "the-hacker-news": {
+  "visits": 3951997,
+  "dr": 87,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "thehackernews.com"
+ },
+ "the-jerusalem-post": {
+  "visits": 15187288,
+  "dr": 86,
+  "country": "Israel",
+  "topic": "News",
+  "domain": "jpost.com"
+ },
+ "the-manual": {
+  "visits": 432358,
+  "dr": 77,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "themanual.com"
+ },
+ "the-pinnacle-list": {
+  "visits": 51946,
+  "dr": 59,
+  "country": "International",
+  "topic": "Business",
+  "domain": "thepinnaclelist.com"
+ },
+ "the-real-deal": {
+  "visits": 1071883,
+  "dr": 83,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "therealdeal.com"
+ },
+ "the-sun-us": {
+  "visits": 20254419,
+  "dr": 82,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "the-sun.com"
+ },
+ "the-zoe-report": {
+  "visits": 656090,
+  "dr": 80,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "thezoereport.com"
+ },
+ "thestreet": {
+  "visits": 16197928,
+  "dr": 87,
+  "country": "United States",
+  "topic": "Business",
+  "domain": "thestreet.com"
+ },
+ "toronto-life": {
+  "visits": 1215159,
+  "dr": 79,
+  "country": "Canada",
+  "topic": "Lifestyle",
+  "domain": "torontolife.com"
+ },
+ "unfinished-man": {
+  "visits": 48237,
+  "dr": 52,
+  "country": "United States",
+  "topic": "Lifestyle",
+  "domain": "unfinishedman.com"
+ },
+ "variety": {
+  "visits": 38389179,
+  "dr": 91,
+  "country": "United States",
+  "topic": "Entertainment",
+  "domain": "variety.com"
+ },
+ "vogue-turkey": {
+  "visits": 369110,
+  "dr": 69,
+  "country": "Türkiye",
+  "topic": "Fashion",
+  "domain": "vogue.com.tr"
+ },
+ "vogue-ukraine": {
+  "visits": 1142302,
+  "dr": 73,
+  "country": "Ukraine",
+  "topic": "Fashion",
+  "domain": "vogue.ua"
+ },
+ "watch-pro": {
+  "visits": 290259,
+  "dr": 70,
+  "country": "United Kingdom",
+  "topic": "Lifestyle",
+  "domain": "watchpro.com"
+ },
+ "wwd": {
+  "visits": 6875777,
+  "dr": 88,
+  "country": "United States",
+  "topic": "Fashion",
+  "domain": "wwd.com"
+ },
+ "xda-developers": {
+  "visits": 7979153,
+  "dr": 84,
+  "country": "United States",
+  "topic": "Tech",
+  "domain": "xda-developers.com"
+ }
+}

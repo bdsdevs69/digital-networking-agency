@@ -11,6 +11,7 @@ import { REGIONS } from "@/content/regions";
 import { SERVICES } from "@/content/services";
 import { extractFaq } from "@/lib/faq";
 import { autoLink } from "@/lib/autolink";
+import { DATA_AS_OF, getReader, visitsText } from "@/lib/readership";
 import { stripFaqSection, unwrapSelfLinks } from "@/lib/merged";
 import gstyles from "../../guides/guides.module.css";
 
@@ -81,11 +82,17 @@ export default async function OutletLanding({
   const faqs = [
     {
       q: `How do I get featured ${o.prep ?? "in"} ${o.name}?`,
-      a: `We develop your story, write the feature to editorial standard, and manage the placement. You approve every word before anything goes live.`,
+      a: o.pitched
+        ? `We develop your story and pitch it to ${o.name} on your behalf. The editors decide what runs, and you approve every word before anything is submitted.`
+        : `We develop your story, write the feature to editorial standard, and manage the placement. You approve every word before anything goes live.`,
     },
     {
       q: `Is the ${o.name} coverage a real, published feature?`,
-      a: `Yes. It is a genuine article published on the outlet, written about you and your work — not an ad you design yourself.`,
+      a: o.pitched
+        ? `If an editor takes the story, yes: it is the publication's own coverage, and nobody can buy or promise it. If they pass, we tell you and look at where else the story fits.`
+        : o.labelled
+          ? `It is a real article published on the outlet, written about you and your work. ${o.name} may mark it as sponsored or partner content under its own policy, and we tell you that before you commit.`
+          : `Yes. It is a genuine article published on the outlet, written about you and your work — not an ad you design yourself.`,
     },
     {
       q: `How long does it take?`,
@@ -102,9 +109,11 @@ export default async function OutletLanding({
   const self = `/get-featured-in/${o.slug}`;
   const guide = o.guideSlug ? getGuide(o.guideSlug) : undefined;
   const guideBody = guide ? unwrapSelfLinks(autoLink(stripFaqSection(guide.body), self), self) : "";
+  const reader = getReader(o.slug);
   const seenQ = new Set(faqs.map((f) => f.q.toLowerCase()));
   const allFaqs = [
     ...faqs,
+    ...(o.faqs ?? []),
     ...(guide ? extractFaq(guide.body).filter((f) => !seenQ.has(f.q.toLowerCase())) : []),
   ];
 
@@ -156,7 +165,9 @@ export default async function OutletLanding({
     { n: "01", t: "Choose your outlet", d: `You want ${o.name}. We confirm it fits your goals.` },
     { n: "02", t: "Share your story", d: "A short call or brief — we do the heavy lifting from there." },
     { n: "03", t: "We write your feature", d: "Written to editorial standard, built around your positioning." },
-    { n: "04", t: "Approve and go live", d: "You approve every word, then we place it and send the link." },
+    o.pitched
+      ? { n: "04", t: "Approve and pitch", d: "You approve every word, then we take it to the editors and report back." }
+      : { n: "04", t: "Approve and go live", d: "You approve every word, then we place it and send the link." },
   ];
 
   return (
@@ -245,6 +256,18 @@ export default async function OutletLanding({
             <strong>Best for:</strong> {o.audience}
           </p>
         </section>
+
+        {/* Estimated audience, linked to the comparison page */}
+        {reader ? (
+          <section className={styles.block}>
+            <h2>How many people read {o.name}</h2>
+            <p>
+              {o.name} gets about {visitsText(reader.visits)} visits a month across the whole site, by the estimate in
+              our placement catalogue ({DATA_AS_OF}). One article reaches a share of that. See{" "}
+              <Link className={styles.link} href={`/publication-readership/${o.slug}`}>{o.name} readership compared with similar publications</Link>.
+            </p>
+          </section>
+        ) : null}
 
         {/* How coverage actually happens here */}
         {o.routes ? (

@@ -1,0 +1,26 @@
+/* Readership tables, on the dark article column. */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 clamp(1.6rem, 3vw, 2.2rem); }
+.stat { display: grid; gap: 6px; padding: 20px; border-radius: 20px; background: var(--bg-2); border: 1px solid var(--line); }
+.stat:first-child { background: var(--lime); border-color: var(--lime); color: var(--lime-ink); }
+.statNum { font: 800 clamp(1.6rem, 2.6vw, 2.2rem)/1 var(--f-display); letter-spacing: -0.04em; }
+.statCap { font-size: 14px; line-height: 1.4; opacity: .72; }
+.scroll { overflow-x: auto; margin: 8px 0 14px; border: 1px solid var(--line); border-radius: 18px; }
+.table { width: 100%; border-collapse: collapse; font-size: 15px; color: rgba(245,245,242,.84); }
+.table caption { text-align: left; padding: 14px 16px 10px; font-size: 13.5px; color: var(--muted); }
+.table th, .table td { padding: 12px 16px; text-align: left; border-top: 1px solid var(--line); white-space: nowrap; }
+.table thead th.num { white-space: normal; }
+.table thead th { font: 600 11.5px var(--f-label); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.table tbody th { font-weight: 600; }
+.table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.table a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.table a:hover { color: var(--lime); }
+.table .here { background: rgba(203,255,0,.1); }
+.table .here th { color: var(--lime); }
+.note { font-size: 14.5px !important; color: var(--muted) !important; }
+.wide { max-width: 1180px; margin: 0 auto; padding: 0 var(--gut) clamp(4rem, 8vw, 6rem); }
+@media (max-width: 600px) {
+  .stats { grid-template-columns: 1fr; }
+  .table { font-size: 14px; }
+  .table th, .table td { padding: 11px 8px; white-space: normal; }
+  .table thead th { font-size: 10px; letter-spacing: .04em; white-space: normal; vertical-align: bottom; }
+}

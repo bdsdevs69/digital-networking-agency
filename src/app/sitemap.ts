@@ -9,6 +9,7 @@ import { REGIONS } from "@/content/regions";
 import { VISA_PAGE, TOP_LISTS_PAGE } from "@/content/landings";
 import { GLOSSARY } from "@/content/glossary";
 import { COMPARISONS } from "@/content/comparisons";
+import { READERSHIP } from "@/lib/readership";
 
 const SITE = "https://www.digitalnetworkingagency.com";
 
@@ -25,6 +26,7 @@ const UPDATED = {
   reviews: new Date("2026-08-11"),
   contact: new Date("2026-08-11"),
   hubs: new Date("2026-09-15"),
+  readership: new Date("2026-12-23"),
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -166,5 +168,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...hubRoutes, ...guideRoutes, ...serviceRoutes, ...outletRoutes, ...caseRoutes];
+  const readershipRoutes: MetadataRoute.Sitemap = [
+    `${SITE}/publication-readership`,
+    ...READERSHIP.map((r) => `${SITE}/publication-readership/${r.outlet.slug}`),
+  ].map((url) => ({ url, lastModified: UPDATED.readership, changeFrequency: "monthly" as const, priority: 0.6 }));
+
+  return [...staticRoutes, ...hubRoutes, ...readershipRoutes, ...guideRoutes, ...serviceRoutes, ...outletRoutes, ...caseRoutes];
 }

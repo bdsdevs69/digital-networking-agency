@@ -51,6 +51,8 @@
   text-wrap: balance;
 }
 .block p { margin: 0 0 12px; color: rgba(245,245,242,.8); font-size: 17px; line-height: 1.72; }
+.link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--lime); text-underline-offset: 4px; }
+.link:hover { color: var(--lime); }
 .audience {
   display: inline-block; margin-top: 6px !important; padding: 10px 16px; border-radius: 14px;
   background: var(--lime-soft); color: var(--lime-ink) !important; font-size: 15.5px !important;

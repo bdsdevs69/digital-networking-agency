@@ -126,6 +126,7 @@ export function SiteFooter() {
               <h3>Resources</h3>
               <Link href="/guides">Blog &amp; Guides</Link>
               <Link href="/publications">Publications</Link>
+              <Link href="/publication-readership">Publication Readership</Link>
               <Link href="/compare">Compare Options</Link>
               <Link href="/pr-for">Industries</Link>
               <Link href="/pr-for/startups">Startup PR Agency</Link>

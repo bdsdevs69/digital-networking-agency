@@ -42,6 +42,7 @@ export function GET() {
   lines.push(`- [About](${SITE}/about): Team, operating principles, and what DNA explicitly does not promise.`);
   lines.push(`- [Services](${SITE}/services): Monthly packages, single A La Carte features, DNA Prime, branding.`);
   lines.push(`- [Publications](${SITE}/publications): The outlets DNA places clients in, by category.`);
+  lines.push(`- [Publication readership](${SITE}/publication-readership): Estimated monthly visits and domain ratings by publication, with a CSV download.`);
   lines.push(`- [Compare](${SITE}/compare): Honest comparison of PR agency vs wire service vs DIY vs DNA.`);
   lines.push(`- [Case studies](${SITE}/case-studies): Real client placements with links to the live articles.`);
   lines.push(`- [Reviews](${SITE}/reviews): Client reviews and video testimonials.`);
