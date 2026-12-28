@@ -10,6 +10,12 @@
 type Target = { re: RegExp; href: string };
 
 const TARGETS: Target[] = [
+  { re: /\b(?:cited by ChatGPT|ChatGPT citations?)\b/, href: "/guides/how-to-get-cited-by-chatgpt" },
+  { re: /\bgenerative engine optimi[sz]ation\b/i, href: "/guides/what-is-generative-engine-optimization" },
+  { re: /\b(?:Google )?AI Overviews\b/, href: "/guides/how-google-ai-overviews-choose-sources" },
+  { re: /\bdo-?follow links?\b/i, href: "/guides/do-publications-give-dofollow-links" },
+  { re: /\btrade publications?\b/i, href: "/guides/trade-vs-consumer-publications" },
+  { re: /\bmagazine covers?\b/i, href: "/guides/how-to-get-on-a-magazine-cover" },
   { re: /\bUSA Today op-eds?\b/, href: "/get-featured-in/usa-today" },
   { re: /\bContributor Content\b/, href: "/get-featured-in/usa-today" },
   { re: /\bHARO\b/, href: "/guides/haro-alternatives" },

@@ -57,6 +57,8 @@ export default function GuidesIndex() {
   const REGIONAL = new Set([
     "how-to-get-press-in-australia",
     "how-to-get-press-in-canada",
+    "how-to-get-press-in-the-uk",
+    "how-to-get-press-in-the-uae",
     "pr-for-australian-small-business",
     "pr-for-canadian-small-business",
     "australian-trade-publications-for-b2b",
@@ -68,6 +70,19 @@ export default function GuidesIndex() {
     "what-counts-as-major-media-for-uscis",
     "when-to-start-press-for-a-visa-petition",
   ]);
+  const AI = new Set([
+    "how-ai-engines-choose-sources",
+    "why-ai-engines-cite-listicles",
+    "what-does-chatgpt-say-about-your-business",
+    "how-to-get-cited-by-chatgpt",
+    "how-chatgpt-perplexity-and-gemini-cite-sources",
+    "how-google-ai-overviews-choose-sources",
+    "what-is-generative-engine-optimization",
+    "which-publications-do-ai-engines-cite-most",
+    "does-press-coverage-help-ai-visibility",
+    "what-to-do-when-ai-gets-your-business-wrong",
+    "is-reddit-still-a-top-source-for-ai-answers",
+  ]);
   const isIndustry = (sl: string) =>
     !REGIONAL.has(sl) &&
     (sl.startsWith("how-to-get-press") ||
@@ -77,6 +92,7 @@ export default function GuidesIndex() {
     outletGuideSlugs.has(sl) ? "Publications"
       : REGIONAL.has(sl) ? "Countries"
       : VISA.has(sl) ? "Visa"
+      : AI.has(sl) ? "AI search"
       : isIndustry(sl) ? "Industries"
       : "How PR works";
 
@@ -105,7 +121,7 @@ export default function GuidesIndex() {
     TOP_LISTS_PAGE && { href: `/${TOP_LISTS_PAGE.slug}`, title: TOP_LISTS_PAGE.h1, desc: TOP_LISTS_PAGE.description, cat: "How PR works", mins: mins(TOP_LISTS_PAGE.body), ...cover(TOP_LISTS_PAGE.h1) },
   ].filter(Boolean) as BlogItem[];
 
-  const ORDER = ["How PR works", "Industries", "Publications", "Countries", "Visa", "Comparisons"];
+  const ORDER = ["How PR works", "AI search", "Industries", "Publications", "Countries", "Visa", "Comparisons"];
   const items = [...guideItems, ...industryItems, ...regionItems, ...compareItems, ...landingItems].sort(
     (a, b) => ORDER.indexOf(a.cat) - ORDER.indexOf(b.cat)
   );
