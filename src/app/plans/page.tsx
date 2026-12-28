@@ -322,33 +322,6 @@ export default async function PlansPage() {
         </div>
       </section>
 
-      {PLANS.map((p) => <PlanDetail key={p.id} p={p} />)}
-
-      {/* premium extras */}
-      <section className={`v-panel ${s.prem}`}>
-        <div className={s.premSide}>
-          <div className={s.frame}>
-            <Cover outlet="Times Square Journal" />
-          </div>
-          <div>
-            <b className={s.premSideT}>Your cover, framed</b>
-            <p>Sent to you after month three, on Authority.</p>
-          </div>
-        </div>
-        <div className={s.premMain}>
-          <h2 className="v-h2">The premium <span className="v-hl">extras.</span></h2>
-          <dl className={s.premList}>
-            {EXTRAS.map((x) => (
-              <div key={x.name}>
-                <dt>{x.name}</dt>
-                <dd>{x.what}</dd>
-                <dd className={s.premOn}>{x.on}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
       {/* side by side */}
       <section className="v-sec v-panel v-paper">
         <div className="v-wrap">
@@ -408,8 +381,35 @@ export default async function PlansPage() {
         </div>
       </section>
 
+      {PLANS.map((p) => <PlanDetail key={p.id} p={p} />)}
+
+      {/* premium extras */}
+      <section className={`v-panel ${s.prem}`}>
+        <div className={s.premSide}>
+          <div className={s.frame}>
+            <Cover outlet="Times Square Journal" />
+          </div>
+          <div>
+            <b className={s.premSideT}>Your cover, framed</b>
+            <p>Sent to you after month three, on Authority.</p>
+          </div>
+        </div>
+        <div className={s.premMain}>
+          <h2 className="v-h2">The premium <span className="v-hl">extras.</span></h2>
+          <dl className={s.premList}>
+            {EXTRAS.map((x) => (
+              <div key={x.name}>
+                <dt>{x.name}</dt>
+                <dd>{x.what}</dd>
+                <dd className={s.premOn}>{x.on}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
       {/* proof */}
-      <section className="v-sec" style={{ paddingTop: 0 }}>
+      <section className="v-sec">
         <Rail
           label="Client placements"
           head={
