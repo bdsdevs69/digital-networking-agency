@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { REGIONS, getRegion } from "@/content/regions";
 import { getOutlet } from "@/content/outlets";
 import { GUIDES } from "@/content/guides";
+import { SERVICES } from "@/content/services";
 import { LandingArticle } from "@/components/LandingArticle";
 import { extractFaq } from "@/lib/faq";
 import { clampDescription, clampTitle } from "@/lib/meta";
@@ -12,13 +13,13 @@ import { guideHref } from "@/lib/merged";
 
 const SITE = "https://www.digitalnetworkingagency.com";
 
-// People search "get featured in <region>", not "PR in <region>". The title
-// targets the phrase; the H1 and body keep the broader framing.
+// Country hubs carry both phrases people search: "PR agency in <country>" and
+// "get featured in <country> media".
 const SEARCH_TITLE: Record<string, string> = {
-  uae: "Get Featured in Middle East Media | DNA PR",
-  uk: "Get Featured in UK Media | Digital Networking Agency",
-  australia: "Get Featured in Australian Media | DNA PR",
-  canada: "Get Featured in Canadian Media | DNA PR",
+  uae: "PR Agency in the UAE: Get Featured in Gulf Media",
+  uk: "PR Agency in the UK: Get Featured in UK Media",
+  australia: "PR Agency in Australia: Get Featured in the Media",
+  canada: "PR Agency in Canada: Get Featured in the Media",
 };
 
 const COUNTRY: Record<string, string> = {
@@ -31,8 +32,23 @@ const COUNTRY: Record<string, string> = {
 // Regional guides that belong to each hub, beyond its outlet guides.
 const REGION_GUIDES: Record<string, string[]> = {
   australia: ["how-to-get-press-in-australia", "pr-for-australian-small-business", "australian-trade-publications-for-b2b"],
-  canada: ["how-to-get-press-in-canada", "pr-for-canadian-small-business", "why-canadian-newspapers-share-content"],
+  canada: ["how-to-get-press-in-canada", "pr-for-canadian-small-business"],
 };
+
+// Industry pages offered on a location page, shown only when the page's own copy
+// talks about that industry.
+const INDUSTRIES: { re: RegExp; slug: string }[] = [
+  { re: /renewable|clean energy|cleantech|solar|wind farm|\benergy\b/i, slug: "energy-and-cleantech" },
+  { re: /logistics|freight|shipping|supply chain|\bports?\b/i, slug: "logistics" },
+  { re: /construction|contractors?|builders?/i, slug: "construction" },
+  { re: /start-?ups?/i, slug: "startups" },
+  { re: /insurance|insurers?/i, slug: "insurance" },
+  { re: /consult(?:ing|ants?|ancy|ancies)/i, slug: "consultants" },
+  { re: /real estate|property/i, slug: "real-estate-agents" },
+  { re: /law firms?|lawyers?|attorneys?/i, slug: "attorneys" },
+  { re: /clinics?|medical|healthcare|physicians?/i, slug: "medical-practices" },
+  { re: /software|SaaS/i, slug: "saas-companies" },
+];
 
 export const dynamicParams = false;
 
@@ -66,6 +82,12 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
   const guideSlugs = [...(REGION_GUIDES[r.slug] ?? [])];
   const guides = guideSlugs.map((s) => GUIDES.find((g) => g.slug === s)).filter((g): g is NonNullable<typeof g> => Boolean(g));
   const faqs = extractFaq(r.body);
+  // Country hubs talk about the press rather than industries, so they fall back
+  // to the first four.
+  const matched = INDUSTRIES.filter((i) => i.re.test(r.body));
+  const industries = (matched.length >= 3 ? matched : INDUSTRIES.slice(0, 4))
+    .map((i) => SERVICES.find((s) => s.slug === i.slug))
+    .filter((s): s is NonNullable<typeof s> => Boolean(s));
 
   const jsonLd = [
     {
@@ -152,6 +174,19 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
         <section className={styles.gsection}>
           <h2 className={styles.gsectionTitle}>How do I get featured in {r.region}?</h2>
           <p className={styles.gsectionBlurb}>{faqs[0].a}</p>
+        </section>
+      ) : null}
+
+      {industries.length ? (
+        <section className={styles.more}>
+          <h2>PR by industry</h2>
+          <ul>
+            {industries.map((s) => (
+              <li key={s.slug}>
+                <Link href={`/pr-for/${s.slug}`}>{s.h1}</Link>
+              </li>
+            ))}
+          </ul>
         </section>
       ) : null}
 

@@ -10,6 +10,7 @@ import { VISA_PAGE, TOP_LISTS_PAGE } from "@/content/landings";
 import { GLOSSARY } from "@/content/glossary";
 import { COMPARISONS } from "@/content/comparisons";
 import { READERSHIP } from "@/lib/readership";
+import PAGE_DATES from "@/content/pageDates.json";
 
 const SITE = "https://www.digitalnetworkingagency.com";
 
@@ -27,6 +28,13 @@ const UPDATED = {
   contact: new Date("2026-08-11"),
   hubs: new Date("2026-09-15"),
   readership: new Date("2026-12-23"),
+};
+
+// Per-page dates from git history (scripts/build-page-dates.py). One shared date
+// told Google that no publication page had changed since August.
+const dateOf = (kind: keyof typeof PAGE_DATES, slug: string, fallback: Date) => {
+  const d = (PAGE_DATES[kind] as Record<string, string>)[slug];
+  return d ? new Date(d) : fallback;
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -95,7 +103,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE}/publications`,
-      lastModified,
+      lastModified: new Date("2026-12-31"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -134,14 +142,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const serviceRoutes: MetadataRoute.Sitemap = SERVICES.map((service) => ({
     url: `${SITE}/pr-for/${service.slug}`,
-    lastModified: UPDATED.services,
+    lastModified: dateOf("services", service.slug, UPDATED.services),
     changeFrequency: "monthly",
     priority: 0.9,
   }));
 
   const outletRoutes: MetadataRoute.Sitemap = OUTLETS.filter((o) => !o.noindex).map((o) => ({
     url: `${SITE}/get-featured-in/${o.slug}`,
-    lastModified: UPDATED.outlets,
+    lastModified: dateOf("outlets", o.slug, UPDATED.outlets),
     changeFrequency: "monthly",
     priority: 0.9,
   }));
@@ -163,7 +171,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...COMPARISONS.map((c) => `${SITE}/compare/${c.slug}`),
   ].map((url) => ({
     url,
-    lastModified: UPDATED.hubs,
+    lastModified: url.includes("/pr-in/") ? dateOf("regions", url.split("/pr-in/")[1], UPDATED.hubs) : UPDATED.hubs,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));

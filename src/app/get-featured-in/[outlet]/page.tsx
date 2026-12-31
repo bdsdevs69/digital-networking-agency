@@ -82,7 +82,7 @@ export default async function OutletLanding({
   const faqs = [
     {
       q: `How do I get featured ${o.prep ?? "in"} ${o.name}?`,
-      a: o.pitched
+      a: o.answer ? o.answer : o.pitched
         ? `We develop your story and pitch it to ${o.name} on your behalf. The editors decide what runs, and you approve every word before anything is submitted.`
         : `We develop your story, write the feature to editorial standard, and manage the placement. You approve every word before anything goes live.`,
     },
